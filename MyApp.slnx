@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MyApp.Application/MyApp.Application.csproj" />
+  <Project Path="MyApp.ConsoleApp/MyApp.ConsoleApp.csproj" />
+  <Project Path="MyApp.Domain/MyApp.Domain.csproj" />
+</Solution>

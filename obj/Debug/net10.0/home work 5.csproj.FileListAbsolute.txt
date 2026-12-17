@@ -1,0 +1,4 @@
+C:\Users\DELL\Desktop\C#\week 2\home work 5\obj\Debug\net10.0\home work 5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\C#\week 2\home work 5\obj\Debug\net10.0\home work 5.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\C#\week 2\home work 5\obj\Debug\net10.0\home work 5.AssemblyInfo.cs
+C:\Users\DELL\Desktop\C#\week 2\home work 5\obj\Debug\net10.0\home work 5.csproj.CoreCompileInputs.cache
